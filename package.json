@@ -1,0 +1,15 @@
+{
+  "name": "youtube-clone",
+  "version": "1.0.0",
+  "description": "Backend Development ",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "backend",
+    "learning"
+  ],
+  "author": "Harisharan",
+  "license": "ISC"
+}
